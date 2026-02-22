@@ -1,0 +1,11 @@
+{
+  "name": "dickless/sdk",
+  "description": "Official PHP SDK for the dickless.io API platform",
+  "version": "0.1.0",
+  "type": "library",
+  "license": "MIT",
+  "authors": [{ "name": "Aetherio LLC", "email": "hello@dickless.ai" }],
+  "require": { "php": ">=8.1", "ext-curl": "*", "ext-json": "*" },
+  "autoload": { "psr-4": { "Dickless\\": "src/" } },
+  "homepage": "https://github.com/aetherio-llc/dickless-php"
+}
